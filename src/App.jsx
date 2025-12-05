@@ -18,7 +18,7 @@ const App = () => {
           </a>
         </p>
         <h1 className=" text-purple-500 text-5xl font-bold  ">
-          <span className=" text-white">Lets</span>Kuntul!
+          <span className=" text-white">Lets</span>Count!
         </h1>
         <button
           onClick={HandleClick}
