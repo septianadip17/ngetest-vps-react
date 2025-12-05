@@ -14,7 +14,7 @@ const App = () => {
             href="https://www.instagram.com/septianiay/"
             className=" duration-200 hover:text-purple-500"
           >
-            Kuntulaksun
+            Halooooo
           </a>
         </p>
         <h1 className=" text-purple-500 text-5xl font-bold  ">
